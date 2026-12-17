@@ -1,0 +1,35 @@
+.work-section { background: var(--dark); color: var(--paper); padding: 100px 3.2% 80px; }
+.work-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 54px; }
+.work-heading h2 { margin: 0; font-size: clamp(42px, 6vw, 82px); line-height: .98; letter-spacing: -.075em; }
+.work-heading p { max-width: 350px; margin: 0 0 5px; color: #b6b7ac; font-size: 15px; line-height: 1.75; }
+.project-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 76px 32px; margin-top: 64px; }
+.section-invite {
+  margin-top: 86px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(242,241,233,.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.section-invite p { margin: 0; color: var(--paper); font-size: 18px; letter-spacing: -.025em; }
+.section-invite a {
+  color: var(--lime);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 16px;
+  border: 1px solid rgba(214,237,85,.55);
+  transition: background .2s ease, color .2s ease;
+}
+.section-invite a:hover { background: var(--lime); color: var(--ink); }
+@media (max-width: 700px) {
+  .work-section { padding: 70px 20px 64px; }
+  .work-heading { display: block; margin-bottom: 34px; }
+  .work-heading h2 { font-size: clamp(40px, 10vw, 52px); }
+  .work-heading p { margin-top: 16px; font-size: 14px; }
+  .project-pair { grid-template-columns: minmax(0, 1fr); gap: 52px; margin-top: 46px; }
+  .section-invite { margin-top: 58px; align-items: flex-start; flex-direction: column; }
+  .section-invite p { font-size: 16px; }
+}
+

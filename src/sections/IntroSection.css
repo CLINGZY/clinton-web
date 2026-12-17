@@ -1,0 +1,91 @@
+.intro {
+  padding: clamp(76px, 10vw, 140px) 3.2% 76px;
+}
+.intro h1 {
+  margin: 0;
+  max-width: 1100px;
+  font-size: clamp(58px, 9.6vw, 138px);
+  line-height: .9;
+  letter-spacing: -.09em;
+  font-weight: 700;
+}
+.intro h1 span { display: block; }
+.intro h1 .intro-highlight { color: var(--olive); }
+.intro-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin: 38px 0 48px;
+}
+.intro-bottom p {
+  max-width: 450px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+.intro-bottom a {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.intro-bottom a:hover {
+  background: var(--lime);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+.intro-bottom a:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.intro-visual {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, .8fr);
+  gap: 14px;
+  height: clamp(280px, 44vw, 600px);
+}
+.intro-main-image, .intro-side-images a {
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #deddd5;
+  border: 1px solid rgba(23,24,19,.12);
+}
+.intro-main-image img, .intro-side-images img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .5s ease;
+}
+.intro-visual a:hover img { transform: scale(1.025); }
+.intro-side-images {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px;
+  min-height: 0;
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .intro { padding: 76px 20px 58px; }
+  .intro h1 { font-size: clamp(40px, 10.5vw, 72px); line-height: .94; letter-spacing: -.085em; }
+  .intro-bottom { align-items: flex-start; flex-direction: column; gap: 20px; margin: 28px 0 34px; }
+  .intro-bottom p { max-width: 420px; font-size: 14px; }
+  .intro-visual { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; height: auto; gap: 10px; }
+  .intro-main-image { aspect-ratio: 1.45; }
+  .intro-side-images { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto; gap: 10px; }
+  .intro-side-images a { aspect-ratio: 1.1; }
+}
+@media (max-width: 390px) {
+  .intro h1 { font-size: clamp(36px, 9.8vw, 42px); letter-spacing: -.075em; }
+}
+
+

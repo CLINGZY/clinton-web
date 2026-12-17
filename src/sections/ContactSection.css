@@ -1,0 +1,32 @@
+﻿.contact-section {
+  background: var(--lime);
+  padding: 100px 3.2%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+}
+.contact-section h2 {
+  margin: 0;
+  font-size: clamp(64px, 10vw, 138px);
+  line-height: .86;
+  letter-spacing: -.095em;
+}
+.contact-section p { margin: 28px 0 0; font-size: 14px; line-height: 1.6; }
+.contact-actions { display: flex; flex-direction: column; min-width: 250px; gap: 10px; }
+.contact-actions a {
+  display: flex; flex-direction: column; gap: 7px;
+  padding: 17px 20px; text-decoration: none;
+  transition: background .2s ease, color .2s ease;
+}
+.contact-actions a span { font-size: 9px; font-weight: 700; letter-spacing: .12em; opacity: .7; }
+.contact-actions a strong { font-size: 14px; font-weight: 600; }
+.contact-whatsapp { background: var(--ink); color: var(--paper); }
+.contact-whatsapp:hover { background: #34372b; }
+.contact-call { border: 1px solid rgba(23,24,19,.45); color: var(--ink); }
+.contact-call:hover { background: rgba(23,24,19,.08); }
+@media (max-width: 700px) {
+  .contact-section { padding: 76px 20px; display: block; }
+  .contact-section h2 { font-size: clamp(58px, 13vw, 88px); }
+  .contact-actions { margin-top: 32px; min-width: 0; }
+}

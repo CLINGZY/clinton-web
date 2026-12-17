@@ -1,0 +1,151 @@
+.approach-section {
+  padding: 112px 3.2% 100px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.approach-top {
+  display: grid;
+  grid-template-columns: 1.2fr .65fr;
+  align-items: end;
+  gap: 10%;
+  padding-bottom: 76px;
+}
+
+.approach-heading {
+  display: none;
+}
+
+.approach-top h2 {
+  margin: 0;
+  font-size: clamp(52px, 7vw, 100px);
+  line-height: .94;
+  letter-spacing: -.085em;
+  font-weight: 600;
+}
+
+.approach-top > p {
+  max-width: 390px;
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.approach-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.approach-step {
+  min-height: 220px;
+  padding: 34px 34px 38px 0;
+}
+
+.approach-step + .approach-step {
+  padding-left: 34px;
+  border-left: 1px solid var(--line);
+}
+
+.approach-step strong {
+  display: block;
+  max-width: 260px;
+  font-size: clamp(21px, 2.2vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -.045em;
+  font-weight: 600;
+}
+
+.approach-step small {
+  display: block;
+  max-width: 300px;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.approach-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  margin-top: 34px;
+  padding: 0 22px;
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.approach-contact:hover {
+  background: var(--olive);
+  transform: translateY(-2px);
+}
+
+.approach-contact:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .approach-section {
+    padding: 78px 20px 76px;
+  }
+
+  .approach-top {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-bottom: 42px;
+  }
+
+  .approach-top h2 {
+    font-size: clamp(43px, 11vw, 62px);
+  }
+
+  .approach-top > p {
+    max-width: 480px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .approach-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .approach-step,
+  .approach-step + .approach-step {
+    min-height: auto;
+    padding: 27px 0 29px;
+    border-left: 0;
+  }
+
+  .approach-step + .approach-step {
+    border-top: 1px solid var(--line);
+  }
+
+  .approach-step strong {
+    max-width: none;
+    font-size: 25px;
+  }
+
+  .approach-step small {
+    max-width: 440px;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+
+  .approach-contact {
+    margin-top: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-contact {
+    transition: none;
+  }
+}

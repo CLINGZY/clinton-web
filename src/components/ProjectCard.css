@@ -1,0 +1,37 @@
+.project-card { min-width: 0; }
+.project-card-image {
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+  overflow: hidden;
+  background: #33352c;
+  aspect-ratio: 1.55;
+  color: var(--paper);
+  text-decoration: none;
+  border: 1px solid rgba(242,241,233,.17);
+}
+.project-card:nth-child(even) .project-card-image { aspect-ratio: 1.42; }
+.project-card-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .6s ease; }
+.project-card-image:hover img { transform: scale(1.02); }
+.project-card-placeholder {
+  width: 100%; min-height: 100%; padding: clamp(22px, 4vw, 54px);
+  display: flex; flex-direction: column; justify-content: space-between;
+  background: linear-gradient(135deg, #45483d, #25271f 72%);
+}
+.project-card-placeholder > span { max-width: 12ch; font-size: clamp(28px, 4vw, 54px); line-height: .98; letter-spacing: -.065em; }
+.project-card-placeholder small { color: #c5c8b8; font-size: 9px; letter-spacing: .12em; }
+.project-info { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 18px 0 0; }
+.project-description { min-width: 0; }
+.project-type { display: block; color: var(--lime); font-size: 11px; margin-bottom: 9px; }
+.project-info h3 { margin: 0 0 8px; font-size: 22px; font-weight: 500; letter-spacing: -.04em; }
+.project-info p { max-width: 440px; margin: 0; color: #b6b7ac; font-size: 14px; line-height: 1.7; }
+.project-visit { flex-shrink: 0; color: var(--paper); font-size: 13px; text-decoration: none; margin-top: 25px; white-space: nowrap; border-bottom: 1px solid rgba(242,241,233,.45); padding-bottom: 5px; }
+.project-visit:hover { color: var(--lime); border-color: var(--lime); }
+@media (max-width: 600px) {
+  .project-info { gap: 12px; }
+  .project-info h3 { font-size: 19px; }
+  .project-info p { font-size: 13px; }
+  .project-visit { margin-top: 24px; font-size: 11px; }
+}
+@media (max-width: 390px) { .project-info { flex-direction: column; } .project-visit { margin-top: 0; } }
+
